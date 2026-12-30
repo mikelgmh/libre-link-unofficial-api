@@ -1,16 +1,16 @@
 {
   "$schema": "./schemas/llu-versions.schema.json",
-  "latest": "4.217.0",
+  "latest": "4.220.0",
   "product": "llu.android",
   "ladder": [
+    "4.220.0",
+    "4.219.0",
+    "4.218.0",
     "4.217.0",
     "4.216.0",
     "4.215.0",
     "4.214.0",
-    "4.213.0",
-    "4.212.0",
-    "4.211.0",
-    "4.210.0"
+    "4.213.0"
   ],
   "regions": [
     "global",
@@ -24,6 +24,6 @@
     "ae",
     "ca"
   ],
-  "updatedAt": "2026-12-29T11:24:48.012Z",
+  "updatedAt": "2026-12-30T11:00:24.929Z",
   "source": "version-watch.yml"
 }
